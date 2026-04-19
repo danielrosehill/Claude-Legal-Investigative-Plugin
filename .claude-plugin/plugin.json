@@ -1,0 +1,12 @@
+{
+  "name": "legal-investigative",
+  "version": "1.0.0",
+  "description": "Claude Code plugin: legal and investigative workflow — log-evidence, analyze-document, redact-content, generate-brief, with legal-research/evidence/osint/document-analysis variants.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Claude-Legal-Investigative-Plugin",
+  "license": "MIT",
+  "keywords": ["legal", "investigative", "evidence", "osint", "redaction", "document-analysis", "chain-of-custody", "proofmode"]
+}
