@@ -54,6 +54,10 @@ This plugin consolidates the following former template repos:
 - Proofmode-Unpacker → `evidence-management` variant (ProofMode handling)
 - Claude-Redaction-And-Obfuscation → `/redact-content` primitive + `document-analysis` variant
 
+## Complementary plugins
+
+- [`digital-evidence`](https://github.com/danielrosehill/Claude-Digital-Evidence-Plugin): General-purpose digital-evidence processing: capture (web pages, Android devices over ADB), hash, OpenTimestamps,…
+
 ## License
 
 MIT
